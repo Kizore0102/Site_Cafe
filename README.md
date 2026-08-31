@@ -1,3 +1,5 @@
+https://kizore0102.github.io/Cafe_Miskatonic/
+
 ## Café Miskatonic
 
 Um site fictício de cafeteria com temática cósmica e lovecraftiana, desenvolvido com foco em prática de HTML, CSS e primeiros passos com JavaScript.
